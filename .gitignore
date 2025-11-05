@@ -1,0 +1,18 @@
+# Backend
+backend/target/
+backend/.idea/
+backend/.vscode/
+backend/*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+application.properties
